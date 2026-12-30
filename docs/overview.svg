@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The three packs and their seventeen skills">
+<rect width="960" height="470" rx="16" fill="#14171c"/>
+<text x="40" y="58" font-size="30" font-weight="700" fill="#f4f5f7">game-craft-skills</text>
+<text x="40" y="88" font-size="17" fill="#aab1bc">17 skills for Claude. About 870 tokens per session, details load only when used.</text>
+<rect x="40" y="116" width="280" height="324" rx="12" fill="#1e232b"/><rect x="40" y="116" width="280" height="6" rx="3" fill="#e8743b"/>
+<text x="60" y="158" font-size="21" font-weight="700" fill="#f4f5f7">render</text><text x="300" y="158" font-size="16" text-anchor="end" fill="#aab1bc">7 skills</text>
+<circle cx="66" cy="190" r="4" fill="#e8743b"/><text x="82" y="196" font-size="17" fill="#dde1e7">make-it-real</text>
+<circle cx="66" cy="225" r="4" fill="#e8743b"/><text x="82" y="231" font-size="17" fill="#dde1e7">lighting-look</text>
+<circle cx="66" cy="260" r="4" fill="#e8743b"/><text x="82" y="266" font-size="17" fill="#dde1e7">shader-write</text>
+<circle cx="66" cy="295" r="4" fill="#e8743b"/><text x="82" y="301" font-size="17" fill="#dde1e7">render-debug</text>
+<circle cx="66" cy="330" r="4" fill="#e8743b"/><text x="82" y="336" font-size="17" fill="#dde1e7">frame-perf</text>
+<circle cx="66" cy="365" r="4" fill="#e8743b"/><text x="82" y="371" font-size="17" fill="#dde1e7">gpu-api</text>
+<circle cx="66" cy="400" r="4" fill="#e8743b"/><text x="82" y="406" font-size="17" fill="#dde1e7">temporal-upscale</text>
+<rect x="340" y="116" width="280" height="324" rx="12" fill="#1e232b"/><rect x="340" y="116" width="280" height="6" rx="3" fill="#3f9d6b"/>
+<text x="360" y="158" font-size="21" font-weight="700" fill="#f4f5f7">gamedesign</text><text x="600" y="158" font-size="16" text-anchor="end" fill="#aab1bc">6 skills</text>
+<circle cx="366" cy="190" r="4" fill="#3f9d6b"/><text x="382" y="196" font-size="17" fill="#dde1e7">game-concept</text>
+<circle cx="366" cy="225" r="4" fill="#3f9d6b"/><text x="382" y="231" font-size="17" fill="#dde1e7">game-balance</text>
+<circle cx="366" cy="260" r="4" fill="#3f9d6b"/><text x="382" y="266" font-size="17" fill="#dde1e7">game-feel</text>
+<circle cx="366" cy="295" r="4" fill="#3f9d6b"/><text x="382" y="301" font-size="17" fill="#dde1e7">level-design</text>
+<circle cx="366" cy="330" r="4" fill="#3f9d6b"/><text x="382" y="336" font-size="17" fill="#dde1e7">playtest</text>
+<circle cx="366" cy="365" r="4" fill="#3f9d6b"/><text x="382" y="371" font-size="17" fill="#dde1e7">game-ui</text>
+<rect x="640" y="116" width="280" height="324" rx="12" fill="#1e232b"/><rect x="640" y="116" width="280" height="6" rx="3" fill="#4a7fd6"/>
+<text x="660" y="158" font-size="21" font-weight="700" fill="#f4f5f7">gamebuild</text><text x="900" y="158" font-size="16" text-anchor="end" fill="#aab1bc">4 skills</text>
+<circle cx="666" cy="190" r="4" fill="#4a7fd6"/><text x="682" y="196" font-size="17" fill="#dde1e7">game-engine</text>
+<circle cx="666" cy="225" r="4" fill="#4a7fd6"/><text x="682" y="231" font-size="17" fill="#dde1e7">game-netcode</text>
+<circle cx="666" cy="260" r="4" fill="#4a7fd6"/><text x="682" y="266" font-size="17" fill="#dde1e7">game-assets</text>
+<circle cx="666" cy="295" r="4" fill="#4a7fd6"/><text x="682" y="301" font-size="17" fill="#dde1e7">game-audio</text>
+</svg>

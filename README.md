@@ -1,5 +1,7 @@
 # game-craft-skills
 
+![The three packs: render, gamedesign and gamebuild, with their 17 skills](docs/overview.svg)
+
 Seventeen small skills that make Claude better at rendering, game design and game building, at a low token cost.
 
 - **About 870 tokens in every session** for all 17 (about 50 each): only names and one-line descriptions.
