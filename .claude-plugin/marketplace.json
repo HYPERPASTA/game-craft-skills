@@ -1,0 +1,22 @@
+{
+  "name": "game-craft",
+  "owner": { "name": "game-craft-skills contributors" },
+  "description": "Small, low-token skills for rendering, game design and game building.",
+  "plugins": [
+    {
+      "name": "render",
+      "source": "./plugins/render",
+      "description": "Realism, lighting, shaders, artifacts, frame time, GPU APIs and upscaling."
+    },
+    {
+      "name": "gamedesign",
+      "source": "./plugins/gamedesign",
+      "description": "Concept and scope, balance, game feel, level design, interface and playtests."
+    },
+    {
+      "name": "gamebuild",
+      "source": "./plugins/gamebuild",
+      "description": "Engine pitfalls (three.js, Godot, Unity, Unreal), netcode, assets and audio."
+    }
+  ]
+}

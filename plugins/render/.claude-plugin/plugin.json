@@ -1,0 +1,8 @@
+{
+  "name": "render",
+  "version": "0.1.0",
+  "description": "Realism, lighting, shaders, artifacts, frame time, GPU APIs and upscaling.",
+  "author": { "name": "game-craft-skills contributors" },
+  "license": "MIT",
+  "keywords": ["rendering", "graphics", "shaders", "games"]
+}

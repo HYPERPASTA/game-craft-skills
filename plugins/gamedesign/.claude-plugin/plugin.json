@@ -1,0 +1,8 @@
+{
+  "name": "gamedesign",
+  "version": "0.1.0",
+  "description": "Concept and scope, balance, game feel, level design, interface and playtests.",
+  "author": { "name": "game-craft-skills contributors" },
+  "license": "MIT",
+  "keywords": ["game-design", "balance", "level-design"]
+}

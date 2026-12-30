@@ -1,0 +1,8 @@
+{
+  "name": "gamebuild",
+  "version": "0.1.0",
+  "description": "Engine pitfalls (three.js, Godot, Unity, Unreal), netcode, assets and audio.",
+  "author": { "name": "game-craft-skills contributors" },
+  "license": "MIT",
+  "keywords": ["gamedev", "threejs", "godot", "unity", "unreal"]
+}
